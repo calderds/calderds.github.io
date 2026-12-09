@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Wideband Magnetic Resonance Fingerprinting for T1 and T2 Mapping Near Cardiac Implantable Electronic Devices"
 collection: talks
 type: "Traditional Poster"
 permalink: /talks/2026_Sedona_1
